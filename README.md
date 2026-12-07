@@ -1,6 +1,6 @@
 # BLM101 – Mini CPU Akümülatör Simülatörü
 
-## 👤 Öğrenci Bilgileri
+##  Öğrenci Bilgileri
 
 | Bilgi | |
 |---|---|
@@ -9,7 +9,7 @@
 | **Bölüm** | Bursa Teknik Üniversitesi – Bilgisayar Mühendisliği |
 | **Ders** | BLM101 Bilgisayar Mühendisliğine Giriş |
 
-## 📌 Proje Konusu
+##  Proje Konusu
 
 **4. Proje – Makine Döngüsü ve Akümülatör (Accumulator) CPU Simülatörü**
 
@@ -17,7 +17,7 @@ Kitap referansı: Chapter 2 (2.1 Computer Architecture, 2.3 Program Execution: F
 
 Bu proje, akümülatör tabanlı basit bir işlemcinin çalışmasını Python ile taklit eder. Kullanıcının girdiği komutlar hafızaya yazılır, işlemci de bu komutları **Getir (Fetch) → Çöz (Decode) → Yürüt (Execute)** döngüsüyle sırayla çalıştırır. Her adımda Program Sayacı (PC) ve Akümülatör (ACC) değerleri ekrana basılır.
 
-## 📁 Dosya Yapısı
+##  Dosya Yapısı
 
 ```
 BLM101_26360859428_AihemaitiAihesanjian
@@ -27,13 +27,13 @@ BLM101_26360859428_AihemaitiAihesanjian
 └── README.md              # Bu dosya
 ```
 
-## ⚙️ Kurulum ve Çalıştırma
+##  Kurulum ve Çalıştırma
 
 **Gereksinim:** Python 3.8 veya üzeri. Harici kütüphane kullanılmamıştır, ek kurulum gerekmez.
 
 1. Repoyu bilgisayarınıza indirin:
    ```bash
-   git clone https://github.com/KULLANICI_ADI/BLM101_OgrenciNo_AdSoyad.git
+   git clone https://github.com/ihsnahmt/BLM101_26360859428_AihemaitiAihesanjian.git
    cd BLM101_OgrenciNo_AdSoyad
    ```
 2. Programı çalıştırın:
@@ -42,7 +42,7 @@ BLM101_26360859428_AihemaitiAihesanjian
    ```
    (Bazı sistemlerde `python3 src/cpu_simulator.py` yazmak gerekebilir.)
 
-## 🖥️ Desteklenen Komutlar
+##  Desteklenen Komutlar
 
 | Komut | Anlamı | Akümülatöre etkisi |
 |---|---|---|
@@ -54,7 +54,7 @@ BLM101_26360859428_AihemaitiAihesanjian
 
 Komutlar büyük/küçük harf fark etmeden yazılabilir (`add 5` ve `ADD 5` aynıdır). En fazla 10 komut girilebilir.
 
-## ▶️ Örnek Çalışma
+##  Örnek Çalışma
 
 Girilen program: `LOAD 10`, `ADD 5`, `SUB 3`, `MUL 2`, `HALT`
 
@@ -93,7 +93,7 @@ Girilen program: `LOAD 10`, `ADD 5`, `SUB 3`, `MUL 2`, `HALT`
 Sonuç (Akümülatör): 24
 ```
 
-## 🧠 Proje ve Algoritma Açıklaması
+##  Proje ve Algoritma Açıklaması
 
 ### Simüle edilen yazmaçlar (Registers)
 
