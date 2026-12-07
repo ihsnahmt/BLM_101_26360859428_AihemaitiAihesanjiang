@@ -20,7 +20,7 @@ Bu proje, akümülatör tabanlı basit bir işlemcinin çalışmasını Python i
 ## 📁 Dosya Yapısı
 
 ```
-BLM101_OgrenciNo_AdSoyad/
+BLM101_26360859428_AihemaitiAihesanjian
 ├── src/
 │   └── cpu_simulator.py   # Simülatörün kaynak kodu
 ├── sunum.pdf              # Konu anlatım sunumu
