@@ -4,8 +4,8 @@
 
 | Bilgi | |
 |---|---|
-| **Ad Soyad** | AD SOYAD |
-| **Öğrenci Numarası** | OGRENCI_NO |
+| **Ad Soyad** | AIHEMAITI AIHESANJIANG |
+| **Öğrenci Numarası** | 26360859428 |
 | **Bölüm** | Bursa Teknik Üniversitesi – Bilgisayar Mühendisliği |
 | **Ders** | BLM101 Bilgisayar Mühendisliğine Giriş |
 
